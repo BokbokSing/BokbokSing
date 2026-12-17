@@ -16,6 +16,12 @@ My teammates and I built a papercraft workspace where makers can compare proposa
 
 Someone can complete a voice exercise and still find it strenuous. I designed and evaluated a prototype that lets people’s reports of vocal effort influence which exercise comes next. In a randomized study with 23 adults, the feedback changed some exercise assignments. Its effect on average effort remained uncertain.
 
-## [Creative work](https://bokboksing.github.io/XuWeiqing.github.io/)
+## Creative tools and interactive spaces
 
-I also make pixel art and design interactive spaces. My portfolio takes the form of a room where each cabinet opens onto a different project. One question I keep coming back to is how an AI agent might notice something in everyday life that gives a person a new idea for what to make.
+I draw pixel art and build tools that let people play with it. One question I keep coming back to is how an AI agent might notice something in everyday life that gives a person a new idea for what to make.
+
+| Project | What you can try | Source |
+| --- | --- | --- |
+| [Bubble Typewriter](https://bokboksing.github.io/XuWeiqing.github.io/apps/typewriter/index.html) | Write a message in floating pixel letters and save it as a transparent sticker. | [Code](https://github.com/BokbokSing/Bubble-Typewriter) |
+| [Bubble Sea](https://bokboksing.github.io/XuWeiqing.github.io/apps/sea/index.html) | Catch a butterfly-shaped bubble and turn it into a fuse bead pattern. | [Code](https://github.com/BokbokSing/Bubble-Sea) |
+| [Locker Studio](https://bokboksing.github.io/XuWeiqing.github.io/) | Open the doors of my 3D portfolio to explore projects in research, art and architecture. | [Code](https://github.com/BokbokSing/Locker-Studio) |
